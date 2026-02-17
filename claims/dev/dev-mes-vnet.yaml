@@ -2,7 +2,7 @@ apiVersion: azure.platform.io/v1alpha1
 kind: VirtualNetwork
 metadata:
   name: dev-mes-vnet
-  namespace: kodak-sso
+  namespace: koerber
 spec:
   parameters:
     location: eastus
